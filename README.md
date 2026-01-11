@@ -27,16 +27,6 @@ One of the standout features of this project is its ability to store and manage 
    - **Accessibility**: Easily access and manipulate stored data for further analysis or reporting.
    - **Efficiency**: Improves the application's efficiency by avoiding repeated data entry and processing.
 
-### Demo Video
-
-Here’s a video demonstration of the Customer Churn Prediction project:
-
-<div align="center">
-  <a href="https://www.linkedin.com/posts/karanraj-kumbala-1566ba283_innovation-machinelearning-datascience-activity-7230575979524411392-HMRv?utm_source=share&utm_medium=member_desktop" target="_blank">
-    <img src="https://www.linkedin.com/posts/karanraj-kumbala-1566ba283_innovation-machinelearning-datascience-activity-7230575979524411392-HMRv?utm_source=share&utm_medium=member_desktop" alt="Watch the video" style="max-width: 100%; height: auto; border-radius: 8px;">
-  </a>
-</div>
-
 ## WEBSITE
 
 
